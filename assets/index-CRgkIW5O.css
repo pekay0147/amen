@@ -91,3 +91,18 @@ a.setRow{text-decoration:none}.app:has(.giftPage){padding:0;max-width:560px}.gif
 @keyframes addB{0%{transform:translateY(-4px)}100%{transform:translateY(5px)}}
 @media (prefers-reduced-motion:reduce){.addAt svg{animation:none}}
 @media (max-height:620px){.addSheet{padding-top:20px}.addSheet h2{font-size:20px;margin-bottom:14px}.addSheet ol{gap:12px}.addSheet li>span{width:42px;height:42px}}
+
+.lisBar>.seek{display:block;position:relative;height:44px;margin:0;touch-action:none;cursor:pointer;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.seek input{display:block;height:44px;pointer-events:none}
+.lisBar .seek+div{margin-top:6px}
+.seek input::-webkit-slider-runnable-track{transition:height .15s}
+.seek.on input::-webkit-slider-runnable-track{height:8px;border-radius:4px}
+.seek.on input::-webkit-slider-thumb{width:24px;height:24px;margin-top:-8px}
+.seek.on input::-moz-range-thumb{width:24px;height:24px}
+.seekTip{--w:172px;position:absolute;z-index:2;bottom:50px;left:clamp(0px,calc(8px + (100% - 16px)*var(--f) - var(--w)/2),calc(100% - var(--w)));width:var(--w);padding:12px 10px 13px;border-radius:20px;background:#fff;color:#14191c;text-align:center;pointer-events:none;box-shadow:0 12px 34px #0007}
+.seekTip b{display:block;font:700 34px/1.1 Pretendard,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.seekTip i{font:600 15px Pretendard,sans-serif;color:#6b7378;letter-spacing:0}
+.seekTip span,.seekTip em{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.seekTip span{margin-top:5px;font:600 14px/1.4 Pretendard,sans-serif}
+.seekTip em{font:500 12.5px/1.4 Pretendard,sans-serif;color:#6b7378}
+@media (max-width:350px){.lisBar>div:last-child{gap:2px}.lisBar .again,.lisBar .rate{font-size:13px;padding:0 4px}}
