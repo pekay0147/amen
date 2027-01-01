@@ -1,7 +1,7 @@
 {
  "name": "Amen",
  "short_name": "Amen",
- "description": "영어 성경 72구절을 하루 한 구절씩",
+ "description": "아침 영어 암송, AM:EN",
  "lang": "ko",
  "id": "./",
  "start_url": "./",
