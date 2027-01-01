@@ -9,10 +9,10 @@
 | A-3 | NASA | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) | https://github.com/getsolus/artwork |
 | A-4 | Julia Craice | [Unsplash License](https://unsplash.com/license) | https://github.com/elementary/wallpapers |
 | A-5 | Felix Hartlieb | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | https://wiki.ubuntu.com/Xubuntu/Roadmap/Specifications/Trusty/CommunityWallpapers/Winners |
-| A-6 | Gilberto Ferreira | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | https://github.com/ubuntucinnamon/ubuntucinnamon-wallpapers |
+| A-6 | Antoine Lamielle | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | https://github.com/getsolus/artwork |
 | A-7 | Monika Murren | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | https://magdeleine.co/photo-by-monika-murren-n-1640/ |
 | A-8 | Zetong Li | [Unsplash License](https://unsplash.com/license) | https://unsplash.com/photos/TbHYpbi_Gbc |
-| A-9 | Eric Li | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | https://unsplash.com/photos/Bkd2eSTq6Nk |
+| A-9 | Christian Ferrer | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | https://github.com/getsolus/artwork |
 | A-10 | Jared Evans | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | https://unsplash.com/photos/Wwg1TzCuV9E |
 | A-11 | Tony Reid | [Unsplash License](https://unsplash.com/license) | https://unsplash.com/photos/UMJUr3st0AE |
 | A-12 | Pushkar Deshpande | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | https://wiki.ubuntu.com/Xubuntu/Roadmap/Specifications/Trusty/CommunityWallpapers/Winners |
@@ -38,7 +38,7 @@
 | C-8 | Sigi Sagi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | https://github.com/UbuntuBudgie/budgie-wallpapers |
 | C-9 | Jeremy Bishop | [Unsplash License](https://unsplash.com/license) | https://unsplash.com/photos/2e3hgvDnCpM |
 | C-10 | UnionTech (deepin) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | https://github.com/linuxdeepin/deepin-wallpapers |
-| C-11 | ezspain | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | https://github.com/UbuntuBudgie/budgie-wallpapers |
+| C-11 | Lingmo OS | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | https://github.com/LingmoOS/velora-wallpapers |
 | C-12 | Pexels | [Pexels License](https://www.pexels.com/license/) | https://www.pexels.com/photo/photo-of-snow-capped-mountain-during-evening-2440024/ |
 | D-1 | acedexplorerabl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | https://github.com/UbuntuBudgie/budgie-wallpapers |
 | D-2 | Gabriel Janich (ziegenmelker5) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | https://github.com/ziegenmelker5/wallpapers |
@@ -46,7 +46,7 @@
 | D-4 | Lucian Dachman | [Unsplash License](https://unsplash.com/license) | https://unsplash.com/photos/qxO2PBn7eKU |
 | D-5 | Quino Al | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | https://unsplash.com/photos/3c_akLTXTek |
 | D-6 | Garrett Patz | [Unsplash License](https://unsplash.com/license) | https://unsplash.com/photos/Ilu1Vv6EYds |
-| D-7 | Aabhas Lall | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | https://github.com/UbuntuBudgie/budgie-wallpapers |
+| D-7 | W.carter | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | https://github.com/getsolus/artwork |
 | D-8 | Nattu Adnan | [Unsplash License](https://unsplash.com/license) | https://unsplash.com/photos/Ai2TRdvI6gM |
 | D-9 | Gabriel Janich (ziegenmelker5) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | https://github.com/ziegenmelker5/wallpapers |
 | D-10 | Pasquale Vitiello | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | https://github.com/UbuntuBudgie/budgie-wallpapers |
@@ -65,7 +65,7 @@
 | E-11 | Cristina Gottardi | [Unsplash License](https://unsplash.com/license) | https://unsplash.com/photos/wndpWTiDuT0 |
 | E-12 | Ryan Schroeder | [Unsplash License](https://unsplash.com/license) | https://unsplash.com/photos/Gg7uKdHFb_c |
 | F-1 | Wolfgang Hasselmann | [Unsplash License](https://unsplash.com/license) | https://unsplash.com/photos/WrVvYxq11Yk |
-| F-2 | Aaron Honeycutt | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | https://github.com/ubuntucinnamon/ubuntucinnamon-wallpapers |
+| F-2 | the5sheepdev | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | https://github.com/UbuntuBudgie/budgie-wallpapers |
 | F-3 | Sean Afnan | [Unsplash License](https://unsplash.com/license) | https://unsplash.com/photos/i17Ln-C-qhE |
 | F-4 | Gabriel Janich (ziegenmelker5) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | https://github.com/ziegenmelker5/wallpapers |
 | F-5 | Dagat | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | https://wiki.ubuntu.com/Xubuntu/Roadmap/Specifications/Trusty/CommunityWallpapers/Winners |
