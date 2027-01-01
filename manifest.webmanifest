@@ -1,14 +1,14 @@
 {
- "name": "Day and Night",
- "short_name": "Day and Night",
+ "name": "Amen",
+ "short_name": "Amen",
  "description": "영어 성경 72구절을 하루 한 구절씩",
  "lang": "ko",
  "id": "./",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#0c1428",
- "theme_color": "#0c1428",
+ "background_color": "#e884fc",
+ "theme_color": "#e884fc",
  "icons": [
   {
    "src": "icon-192.png",
