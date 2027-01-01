@@ -73,3 +73,12 @@ a.setRow{text-decoration:none}.app:has(.giftPage){padding:0;max-width:560px}.gif
 .addSub{min-height:48px;background:none;color:var(--dim)}
 @keyframes addF{0%{opacity:0}}@keyframes addU{0%{transform:translateY(60px);opacity:0}}
 @media (prefers-reduced-motion:reduce){.addBack,.addSheet{animation:none}}
+
+.wb.wsave{width:auto;min-width:112px;height:46px;min-height:46px;padding:0 16px;border-radius:23px;font:700 14px Pretendard,sans-serif;white-space:nowrap}
+.wmodel{min-width:0;flex:0 1 auto;padding:0 12px 0 15px}
+.wmodel>span{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.wmodel svg{flex:none}
+.wall .addNote{margin:0 2px 16px}
+.wall .addBack{position:absolute}
+.wall .addSheet :focus-visible{outline-color:var(--ink)}
+@media (max-width:374px){.wbar{gap:7px}.wb.wsave{min-width:0;padding:0 13px;font-size:13.5px}}
