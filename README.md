@@ -27,3 +27,5 @@ python3 -m http.server 8000
 
 - 본문: BSB, WEB, KJV, 개역한글
 - 사진: [PHOTOS.md](PHOTOS.md)
+- 배경음악: 저작권이 끝난 찬송가 네 곡(Amazing Grace, Abide with Me, Nearer, My God, to Thee, What a Friend We Have in Jesus)을 이 앱을 위해 편곡해 연주
+- 피아노 음원: Salamander Grand Piano V3, Alexander Holm, CC BY 3.0
