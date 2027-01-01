@@ -82,3 +82,12 @@ a.setRow{text-decoration:none}.app:has(.giftPage){padding:0;max-width:560px}.gif
 .wall .addBack{position:absolute}
 .wall .addSheet :focus-visible{outline-color:var(--ink)}
 @media (max-width:374px){.wbar{gap:7px}.wb.wsave{min-width:0;padding:0 13px;font-size:13.5px}}
+
+.addSheet{outline:0}
+.addAt{display:flex;align-items:center;gap:6px;height:44px;margin:2px 0 6px;color:#a93fca;font-size:14px;font-weight:700}
+.addAt svg{width:28px;height:28px;stroke-width:2.6;animation:addB 1s ease-in-out infinite alternate}
+.addAt.c{justify-content:center}.addAt.c span{width:0;white-space:nowrap;direction:rtl}
+.addAt.r{justify-content:flex-end;padding-right:6px}
+@keyframes addB{0%{transform:translateY(-4px)}100%{transform:translateY(5px)}}
+@media (prefers-reduced-motion:reduce){.addAt svg{animation:none}}
+@media (max-height:620px){.addSheet{padding-top:20px}.addSheet h2{font-size:20px;margin-bottom:14px}.addSheet ol{gap:12px}.addSheet li>span{width:42px;height:42px}}
